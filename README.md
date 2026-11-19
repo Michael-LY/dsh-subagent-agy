@@ -5,7 +5,7 @@
 DSH (DeepSeek Harness) plugin: delegate one-shot tasks to the local **Antigravity CLI (`agy`)**, and provide two independent sidebar panels for **Gemini Web Deep Research** and **Gemini Web Chat**.
 
 - npm package: `dsh-subagent-agy`
-- Current version: `0.6.2`
+- Current version: `0.6.4`
 - Repository: <https://github.com/Michael-LY/dsh-subagent-agy>
 
 ---
@@ -90,7 +90,7 @@ pnpm install
 
 ### 2.4 Requirements
 
-- Node.js `>=22.19.0`, DSH `>=0.2.2-rc.3 <0.3.0-0`.
+- Node.js `>=22.19.0`, DSH `>=0.2.2-rc.5 <0.3.0-0`.
 - `agy` CLI installed and authenticated locally (default path: `%USERPROFILE%\.gemini\bin\agy.exe`).
 - Gemini Web features require local `python` and `playwright` (`pip install playwright`); uses the system default browser (Chrome/Edge), so `playwright install` is not required.
 
